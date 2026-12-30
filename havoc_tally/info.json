@@ -1,6 +1,6 @@
 {
   "name": "Havoc Tally",
-  "description": "Displays each player's completed Havoc mission count as an extra number extending True Level's level display. Counts of other Havoc Tally users are shared through the game's own presence channel. Requires True Level.",
-  "version": "0.5.0",
+  "description": "Shows Havoc wins alongside True Level and optional squad mission wins. Reads counts shared by True Level, Havoc Tally and True Account Level. Requires True Level.",
+  "version": "0.5.7",
   "author": "Moisten"
 }

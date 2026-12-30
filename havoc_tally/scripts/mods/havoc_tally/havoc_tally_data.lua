@@ -140,6 +140,13 @@ local data = {
 					},
 				},
 			},
+			{
+				setting_id = "experimental_tools",
+				type = "checkbox",
+				default_value = false,
+				title = "experimental_tools",
+				tooltip = "experimental_tools_description",
+			},
 		},
 	},
 }

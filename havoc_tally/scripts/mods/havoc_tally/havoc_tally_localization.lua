@@ -33,8 +33,8 @@ return {
 		["zh-cn"] = "分享我的场数",
 	},
 	share_tally_description = {
-		en = "Publish your own count through the game's presence channel so other Havoc Tally users can see it.",
-		["zh-cn"] = "通过游戏自带的在线状态通道发布你自己的场数，供其他装了本 mod 的玩家查看。",
+		en = "Share your wins via Havoc Tally. Other mods, including compatible True Level versions, may share independently.",
+		["zh-cn"] = "仅控制 HT 发布自己的胜场。兼容版 True Level 等其他模组仍可独立共享。",
 	},
 	hide_zero = {
 		en = "Hide zero counts",
@@ -151,5 +151,13 @@ return {
 	show_character_description = {
 		en = "Inventory and main menu character name.",
 		["zh-cn"] = "库存与主菜单的角色名。",
+	},
+	experimental_tools = {
+		en = "Experimental diagnostics",
+		["zh-cn"] = "实验性功能（只读诊断）",
+	},
+	experimental_tools_description = {
+		en = "Use /htrprofiles to check social and session profiles. Observe Havoc summary fields and mission results. /htr and /htrsummary show diagnostics. /htrsummary self, /htrmission and /htrhistory request your own data in the hub. Does not change sharing.",
+		["zh-cn"] = "用 /htrprofiles 查看社交与同场档案采样。观察浩劫摘要字段和结算。/htr 和 /htrsummary 查看诊断，/htrsummary self 在大厅对照本人苦修与摘要，/htrmission 和 /htrhistory 在大厅查询本人数据。不改变共享设置。",
 	},
 }
